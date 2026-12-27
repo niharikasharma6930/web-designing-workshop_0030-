@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16</title>
+  <style>
+    .field {
+      margin-bottom: 14px;
+    }
+    textarea {
+      display: block;
+      margin-top: 6px;
+      width: 420px;
+      height: 140px;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <div class="field">
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="cse">CSE</option>
+        <option value="ece" selected>ECE</option>
+        <option value="mech">MECH</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="feedback">Feedback:</label>
+      <textarea id="feedback" name="feedback" placeholder="Write here..."></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+  </form>
+</body>
+</html>
