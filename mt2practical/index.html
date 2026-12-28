@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #dcebf5;
+      padding: 24px;
+    }
+
+    .outer-frame {
+      width: 100%;
+      max-width: 440px;
+      background: #cbe3f2;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(24, 64, 108, 0.14);
+    }
+
+    .header-pill {
+      background: #1d57b8;
+      color: #ffffff;
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(29, 87, 184, 0.25);
+    }
+
+    .card {
+      background: #eef6fb;
+      border-radius: 14px;
+      padding: 32px 28px 28px;
+      box-shadow: inset 0 0 0 1px rgba(29, 87, 184, 0.12);
+    }
+
+    .avatar-wrap {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: #1453b8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-wrap svg {
+      width: 44px;
+      height: 44px;
+      fill: #eef6fb;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #162238;
+      margin-bottom: 24px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 14px;
+    }
+
+    .input-group svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      fill: #334155;
+      pointer-events: none;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 13px 14px 13px 42px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+      font-size: 1rem;
+      color: #0f172a;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input-group input::placeholder {
+      color: #64748b;
+    }
+
+    .input-group input:focus {
+      border-color: #1d57b8;
+      box-shadow: 0 0 0 3px rgba(29, 87, 184, 0.15);
+    }
+
+    .btn-login {
+      width: 100%;
+      margin-top: 8px;
+      padding: 13px;
+      border: none;
+      border-radius: 8px;
+      background: #0f52ba;
+      color: #ffffff;
+      font-size: 1.08rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-login:hover {
+      background: #0b3f91;
+    }
+
+    .forgot-wrap {
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    .forgot-wrap a {
+      color: #0f52ba;
+      font-size: 0.96rem;
+      text-decoration: underline;
+    }
+
+    .forgot-wrap a:hover {
+      color: #0b3f91;
+    }
+  </style>
+</head>
+<body>
+  <main class="outer-frame">
+    <div class="header-pill">1. Login Page</div>
+
+    <section class="card" aria-label="Student Login">
+      <div class="avatar-wrap" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2.25c-4.2 0-7.5 2.1-7.5 4.5V20.5h15v-1.75c0-2.4-3.3-4.5-7.5-4.5z" />
+        </svg>
+      </div>
+
+      <h1>Student Login</h1>
+
+      <form action="#" method="post">
+        <div class="input-group">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-3.87 0-7 1.94-7 4.33V20h14v-1.67C19 15.94 15.87 14 12 14z" />
+          </svg>
+          <input type="text" name="username" placeholder="Username" required />
+        </div>
+
+        <div class="input-group">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2zm-6 7.73V18a1 1 0 0 0 2 0v-1.27a1.5 1.5 0 1 0-2 0zM10 9V7a2 2 0 0 1 4 0v2h-4z" />
+          </svg>
+          <input type="password" name="password" placeholder="Password" required />
+        </div>
+
+        <button type="submit" class="btn-login">Login</button>
+
+        <div class="forgot-wrap">
+          <a href="#forgot-password">Forgot Password?</a>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
